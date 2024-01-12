@@ -4,6 +4,7 @@
 - [React-Player를 활용한 비디오 플레이어 커스텀](https://github.com/MusicDigging/Mudig_FE/wiki/D_React%E2%80%90Player%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%B9%84%EB%94%94%EC%98%A4-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4-%EC%BB%A4%EC%8A%A4%ED%85%80)
 ## 트러블 슈팅
 - 트러블 슈팅
-## 유저 피드백 반영
+## 유저 피드백
+- [유저 피드백 방식](https://github.com/MusicDigging/Mudig_FE/wiki/%EC%9C%A0%EC%A0%80%ED%94%BC%EB%93%9C%EB%B0%B1-%EB%B0%98%EC%98%81)
 ## 리팩토링
 ## 협업
