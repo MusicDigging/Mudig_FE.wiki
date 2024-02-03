@@ -14,7 +14,8 @@
 - [리액트 쿼리 ‐ fetching된 데이터 실시간 갱신](https://github.com/MusicDigging/Mudig_FE/wiki/T_%EB%A6%AC%EC%95%A1%ED%8A%B8-%EC%BF%BC%EB%A6%AC-%E2%80%90-fetching%EB%90%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EA%B0%B1%EC%8B%A0)
 
 ## 유저 피드백
-- [유저 피드백](https://github.com/MusicDigging/Mudig_FE/wiki/%EC%9C%A0%EC%A0%80%ED%94%BC%EB%93%9C%EB%B0%B1)
+- [유저 피드백 프로세스](https://github.com/MusicDigging/Mudig_FE/wiki/%EC%9C%A0%EC%A0%80%ED%94%BC%EB%93%9C%EB%B0%B1)
+- [유저 피드백 반영](https://github.com/MusicDigging/Mudig_FE/wiki/%EC%9C%A0%EC%A0%80-%ED%94%BC%EB%93%9C%EB%B0%B1-%EB%B0%98%EC%98%81)
 ## 리팩토링
 ## 협업
 - [Mudig 협업](https://github.com/MusicDigging/Mudig_FE/wiki/Mudig-%ED%98%91%EC%97%85)
