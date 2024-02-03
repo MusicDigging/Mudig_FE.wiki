@@ -1,1 +1,4 @@
-Welcome to the Mudig_FE wiki!
+안녕하세요 Mudig 프론트엔드팀의 wiki입니다! 😄
+
+Mudig을 개발하는 동안 발생했던 트러블 슈팅과 핵심 기능 등 Mudig과 관련된 상세 문서들을 확인할 수 있습니다.
+
